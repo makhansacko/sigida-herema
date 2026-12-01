@@ -50,8 +50,8 @@ export const NODES = [
 	{
 		id: 's_osc', kind: 'appui', x: 360, y: 231, icon: 'appui',
 		label: 'Appui technique et financier au réseau d’OSC',
-		what: 'Search soutient techniquement et financièrement les OSC du réseau Sigida Herema, qui mènent ensuite le plaidoyer et les dialogues.',
-		m: [{ ind: 'Appuis fournis aux OSC du réseau (nature, montants, calendrier)', src: 'doc' }],
+		what: 'Search soutient techniquement et financièrement les membres du réseau Sigida Herema (OSC et médias), qui mènent ensuite le plaidoyer et les dialogues.',
+		m: [{ ind: 'Appuis fournis aux membres du réseau (nature, montants, calendrier)', src: 'doc' }],
 		check: 'L’appui est-il adapté aux besoins des OSC et ancré dans leurs pratiques ? (pertinence, durabilité)'
 	},
 	{

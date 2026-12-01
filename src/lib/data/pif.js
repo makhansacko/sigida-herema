@@ -24,7 +24,7 @@ export const SIGNES = [
 
 /** Les 3 niveaux de population (piste « Évaluation » du guide), appliqués à Sigida Herema. */
 export const NIVEAUX = [
-	{ label: 'Noyau', def: 'Ceux que le programme sert directement.', ici: 'OSC du réseau Sigida Herema, journalistes et médias formés, radios partenaires de l’URTEL.', outils: 'Enquêtes OSC (80) et médias (40), entretiens, safeguarding' },
+	{ label: 'Noyau', def: 'Ceux que le programme sert directement.', ici: 'Membres du réseau Sigida Herema (OSC et médias), journalistes formés, radios partenaires de l’URTEL.', outils: 'Enquêtes OSC (80) et médias (40), entretiens, safeguarding' },
 	{ label: 'Groupe secondaire', def: 'Ceux qui sont touchés sans être directement impliqués.', ici: 'Auditeurs des émissions, participants aux dialogues et aux forums, autorités et leaders coutumiers associés.', outils: 'Groupes de discussion, entretiens, ménages exposés au projet' },
 	{ label: 'Environnement systémique', def: 'La population des zones, exposée ou non au projet.', ici: 'Population de Bamako, Mopti et Gao.', outils: 'Enquête ménages (384)' }
 ];
